@@ -25,7 +25,7 @@ The language is picked from your browser the first time, then remembered. You ca
 
 ## House rules
 
-- **Pishti:** 2 players, first to 101 points. A pişti (matching a single card) scores 10, a Jack on a single Jack scores 20.
+- **Pishti:** 2 players, first to 101 points. A pishti (matching a single card) scores 10, a Jack on a single Jack scores 20.
 - **Poker:** no-limit Texas Hold'em, blinds 10/20, everyone starts with 1000 chips, 1-3 opponents, side pots supported.
 - **Papaz Kaçtı (Old Maid):** a single King stays in play, any two cards of the same rank make a pair, 1-3 opponents. Whoever is left with the King loses.
 - **Blackjack:** 4 decks, the dealer stands on 17, blackjack pays 3:2, double down and one split are allowed. No insurance.
